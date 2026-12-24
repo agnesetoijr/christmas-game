@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- [GANTI] judul di tab browser -->
+<title>Desa Natal Kecil</title>
+<meta name="claude:search" content="Game 3D eksplorasi ucapan Natal berbahasa Indonesia. Pemain mengisi nama, memilih karakter, menjelajahi desa bersalju, memutar kotak musik, membaca surat berisi ayat Alkitab, lalu masuk rumah untuk animasi ucapan Natal keluarga.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="start" class="hide">
+  <!-- [GANTI] judul game di layar awal -->
+  <div><h1>Desa Natal Kecil</h1></div>
+  <form id="form" novalidate>
+    <!-- [GANTI] tulisan isian nama, pilihan karakter, dan tombol masuk -->
+    <label for="nama">Nama<input id="nama" maxlength="24" autocomplete="off" placeholder="Tulis namamu"></label>
+    <div class="pick" role="group" aria-label="Pilih karakter">
+      <button type="button" data-g="m" aria-pressed="true">Laki-laki 🙎🏻‍♂️</button>
+      <button type="button" data-g="f" aria-pressed="false">Perempuan 🙎🏻‍♀️</button>
+    </div>
+    <div id="err" aria-live="polite"></div>
+    <button type="submit">Masuk ke desa 🏡</button>
+  </form>
+</div>
+
+<div id="tags"></div>
+<div id="hud" class="hide">
+  <div id="top">
+    <div id="quest"></div>
+    <button id="mute" type="button" aria-label="Matikan musik" title="Musik">🔇</button>
+  </div>
+  <div id="joy" aria-hidden="true"><div id="knob"></div></div>
+  <button id="act" class="hide" type="button"></button>
+  <!-- [GANTI] petunjuk kontrol -->
+  <div id="tip">Jalan: WASD / panah, joystick, atau ketuk tanah. Aksi: tombol E.</div>
+</div>
+
+<div id="modal" class="hide" role="dialog" aria-modal="true"><div id="card"></div></div>
+
+<div id="scene-ui" class="hide">
+  <div id="caption"></div>
+  <!-- [GANTI] pertanyaan "main lagi" dan tulisan tombolnya -->
+  <div id="final" class="hide"><h2 id="wish"></h2><button id="simpan" type="button">📸 Simpan ucapan</button><button id="again" type="button">Main lagi</button><button id="cukup" type="button" class="alt">Selesai</button></div></div></div>
+</div>
+<div id="bubbles"></div>
+<div id="langit" aria-hidden="true">
+<svg id="kereta" viewBox="0 0 380 100" fill="#050a1c" stroke="#050a1c" stroke-linecap="round">
+  <path stroke="none" d="M10 52Q12 78 40 78H95Q112 76 112 52Q100 64 88 62H40Q28 60 26 40Q12 38 10 52ZM68 22Q70 4 50 10Q70 12 86 23ZM80 29q16 8-3 20z"/>
+  <path fill="none" stroke-width="4" d="M8 92H105Q122 90 118 76M35 78V92M85 78V92M78 45L103 53"/>
+  <circle cx="40" cy="48" r="18"/><ellipse cx="73" cy="52" rx="13" ry="18"/><circle cx="77" cy="28" r="10"/><circle cx="50" cy="10" r="4"/>
+  <path fill="none" stroke-width="1.5" d="M103 53Q150 70 190 55T270 55T348 48"/>
+  <g id="rusa" transform="translate(150 24)"><ellipse cx="28" cy="35" rx="19" ry="9"/><path d="M38 30L50 14L57 20L47 39Z"/><ellipse cx="57" cy="17" rx="9" ry="5"/>
+  <path fill="none" stroke-width="3" d="M52 13L45 1M48 7L40 5M55 12L58 1M57 7L64 3M16 40L4 52M22 42L19 58M38 42L48 55M44 38L60 45"/></g>
+  <use href="#rusa" x="78" y="-6"/><use href="#rusa" x="156" y="-12"/>
+</svg>
+</div>
+<div id="pamit" class="hide">
+  <h2 id="pamit-judul"></h2>
+  <!-- [GANTI] pesan dan tombol di layar perpisahan -->
+  <p>Damai Natal menyertaimu. Sampai jumpa di Natal berikutnya.</p>
+  <button id="balik" type="button" class="alt">Berubah pikiran? Main lagi</button>
+</div>
+<div id="fade"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<!-- Urutan file di bawah jangan diubah -->
+<script src="js/dasar.js"></script>
+<script src="js/karakter.js"></script>
+<script src="js/peta.js"></script>
+<script src="js/snowman-hadiah.js"></script>
+<script src="js/keluarga.js"></script>
+<script src="js/musik.js"></script>
+<script src="js/surat.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/santa.js"></script>
+<script src="js/akhir.js"></script>
+<script src="js/foto.js"></script>
+<script src="js/utama.js"></script>
+</body>
+</html>

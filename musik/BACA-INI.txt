@@ -1,0 +1,12 @@
+Taruh file MP3 kamu di folder ini dengan nama persis seperti berikut:
+
+hohoho.mp3              suara Santa di pembuka
+we-wish-you.mp3         lagu latar dari awal dan saat ucapan keluarga
+ucapan.mp3              suara keluarga mengucapkan selamat
+jingle-bells.mp3        kotak musik (Ceria)
+deck-the-halls.mp3      kotak musik (Ceria)
+joy-to-the-world.mp3    kotak musik (Ceria)
+o-christmas-tree.mp3    kotak musik (Tenang)
+silent-night.mp3        kotak musik (Haru)
+
+Kalau sebuah file tidak ada, game memakai suara buatan sebagai cadangan.

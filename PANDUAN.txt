@@ -1,0 +1,29 @@
+DESA NATAL KECIL
+
+Isi folder
+  index.html   tulisan di layar (judul, tombol, petunjuk)
+  style.css    warna, font, ukuran, tata letak
+  js/          kode game, dibagi per bagian:
+    dasar.js            Renderer, kamera, dan pembuat bentuk 3D
+    karakter.js         Desain dan animasi karakter
+    peta.js             Desa: tanah, pohon, rumah, kotak musik, kotak surat, salju
+    snowman-hadiah.js   Snowman dan kotak hadiah
+    keluarga.js         Ruang keluarga untuk adegan akhir
+    musik.js            Lagu dan kotak musik
+    surat.js            Isi surat dan animasi amplop
+    menu.js             Status game, isian nama, dan panel pop-up
+    santa.js            Animasi Santa di pembuka
+    akhir.js            Adegan akhir, main lagi, dan perpisahan
+    foto.js             Suara ucapan dan tombol Simpan ucapan
+    utama.js            Kontrol, loop game, dan mulai (dimuat paling akhir)
+  musik/       tempat file MP3
+
+Cara menjalankan
+  Ekstrak dulu ZIP-nya, lalu buka index.html. Perlu internet (library Three.js).
+
+Cara mencari bagian yang bisa diganti
+  Buka salah satu file di editor, tekan Ctrl+F, cari: [GANTI]
+
+Tentang suara
+  Browser bisa memblokir suara otomatis sebelum layar disentuh.
+  Santa tetap terbang sekali lalu turun; "hohoho" diputar pada sentuhan pertama.
